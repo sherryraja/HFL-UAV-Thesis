@@ -1,0 +1,18 @@
+waypoint_nav:
+  ros__parameters:
+    bounds: '{"xmin": -2, "xmax": 2, "ymin": -2, "ymax": 2}'
+    target_name: "/Quadcopter[0]/target"
+    body_path: "/Quadcopter[0]/base"
+    altitude: 1.2
+    speed: 0.10
+    dt: 0.05
+    patrol_margin: 0.05
+    lead_max: 0.30
+
+base_zone_monitor:
+  ros__parameters:
+    bounds: '{"xmin": -2, "xmax": 2, "ymin": -2, "ymax": 2}'
+    base_names: ["1","2","3","4"]
+    hysteresis: 0.07
+    pose_topic: "telemetry/pose"
+    event_topic: "zone/event"

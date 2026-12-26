@@ -1,0 +1,9 @@
+pandas
+matplotlib
+numpy==1.26.4
+coppeliasim-zmqremoteapi-client
+flwr==1.9.0
+cryptography==42.0.8
+torch
+torchvision
+codecarbon<3

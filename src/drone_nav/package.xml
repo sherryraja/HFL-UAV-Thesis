@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+    <name>drone_nav</name>
+    <version>0.0.1</version>
+    <description>Hierarchical federated learning for UAV classification using ROS 2, Flower, and CoppeliaSim</description>
+
+    <maintainer email="rjashr99p14z236f@studenti.unime.it">Shehryar Raja</maintainer>
+    <license>MIT</license>
+
+    <!-- Build system for Python ROS 2 packages -->
+    <buildtool_depend>ament_python</buildtool_depend>
+
+    <!-- Runtime dependencies -->
+    <exec_depend>rclpy</exec_depend>
+    <exec_depend>std_msgs</exec_depend>
+    <exec_depend>geometry_msgs</exec_depend>
+    <exec_depend>std_srvs</exec_depend>
+    <exec_depend>launch</exec_depend>
+    <exec_depend>launch_ros</exec_depend>
+
+    <export>
+        <build_type>ament_python</build_type>
+    </export>
+</package>

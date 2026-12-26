@@ -1,0 +1,16 @@
+services:
+  ros2:
+    build:
+      context: .                  # <-- project root
+      dockerfile: docker/Dockerfile
+    platform: linux/arm64/v8      # <-- Apple Silicon native (or linux/amd64 with Rosetta)
+    container_name: drone_nav_ros2
+    volumes:
+      - ./:/ws
+    working_dir: /ws
+    tty: true
+    stdin_open: true
+    environment:
+      - COPPELIA_HOST=host.docker.internal
+      - COPPELIA_PORT=23000
+      - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
